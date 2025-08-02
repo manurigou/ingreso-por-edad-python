@@ -1,0 +1,37 @@
+-------------------------------
+Problematica:
+El usuario quiere saber si puede entrar a un boliche segun la edad del cliente
+-------------------------------
+
+-------------------------------
+Algoritmo:
+1. Solicitar al usuario que ingrese la edad del cliente
+2. Verificar si la edad ingresada cumple con el requisito para entrar al boliche
+3. Mostrar al usuario si su cliente puede o no ingresar al boliche
+-------------------------------
+
+-------------------------------
+Pseudocodigo:
+
+Inicio:
+
+# Paso 1: Solicitar al usuario que ingrese la edad del cliente
+Mostrar mensaje: "Por favor, ingrese la edad del cliente: "
+Leer el dato ingresado y asignarlo a la variable edad
+
+# Paso 2: Verificar si la edad ingresada cumple con el requisito para entrar al boliche
+Si edad >= 18 entonces
+    asignarle a la variable permitido que sea verdadero
+sino
+    asignarle a la variable permitido que sea falso
+Fin Si
+
+# Paso 3: Mostrar al usuario si su cliente puede o no ingresar a la discoteca
+
+Si permitido es verdadero  
+    Mostrar mensaje: "Podes entrar al boliche!"
+sino    
+    Mostrar mensaje: "Lo sentimos mucho, no podes entrar al boliche siendo menor de edad
+Fin Si
+
+Fin
